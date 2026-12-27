@@ -123,4 +123,42 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get resetToDefaultsMessage =>
       'All durations and the session count will be restored to their default values.';
+
+  @override
+  String get notificationChannelOngoingName => 'Active timer';
+
+  @override
+  String get notificationChannelOngoingDesc =>
+      'Shows the remaining time while the Pomodoro timer is running.';
+
+  @override
+  String get notificationChannelAlertsName => 'Timer alerts';
+
+  @override
+  String get notificationChannelAlertsDesc =>
+      'Notifies when a focus session or break finishes.';
+
+  @override
+  String get notificationDefaultAction => 'Open timer';
+
+  @override
+  String get notificationPaused => 'Paused';
+
+  @override
+  String get notificationWorkFinishedBody => 'Time for a short break.';
+
+  @override
+  String get notificationWorkFinishedLongBreakBody => 'Time for a long break.';
+
+  @override
+  String get notificationBreakFinishedBody => 'Time to get back to work.';
+
+  @override
+  String get notificationRunningShortBreakNext => 'Next: Short break';
+
+  @override
+  String get notificationRunningLongBreakNext => 'Next: Long break';
+
+  @override
+  String get notificationRunningWorkNext => 'Next: Work';
 }

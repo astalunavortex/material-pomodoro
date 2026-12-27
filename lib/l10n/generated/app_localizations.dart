@@ -325,6 +325,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All durations and the session count will be restored to their default values.'**
   String get resetToDefaultsMessage;
+
+  /// No description provided for @notificationChannelOngoingName.
+  ///
+  /// In en, this message translates to:
+  /// **'Active timer'**
+  String get notificationChannelOngoingName;
+
+  /// No description provided for @notificationChannelOngoingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Shows the remaining time while the Pomodoro timer is running.'**
+  String get notificationChannelOngoingDesc;
+
+  /// No description provided for @notificationChannelAlertsName.
+  ///
+  /// In en, this message translates to:
+  /// **'Timer alerts'**
+  String get notificationChannelAlertsName;
+
+  /// No description provided for @notificationChannelAlertsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifies when a focus session or break finishes.'**
+  String get notificationChannelAlertsDesc;
+
+  /// No description provided for @notificationDefaultAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Open timer'**
+  String get notificationDefaultAction;
+
+  /// No description provided for @notificationPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get notificationPaused;
+
+  /// No description provided for @notificationWorkFinishedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a short break.'**
+  String get notificationWorkFinishedBody;
+
+  /// No description provided for @notificationWorkFinishedLongBreakBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a long break.'**
+  String get notificationWorkFinishedLongBreakBody;
+
+  /// No description provided for @notificationBreakFinishedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Time to get back to work.'**
+  String get notificationBreakFinishedBody;
+
+  /// No description provided for @notificationRunningShortBreakNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: Short break'**
+  String get notificationRunningShortBreakNext;
+
+  /// No description provided for @notificationRunningLongBreakNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: Long break'**
+  String get notificationRunningLongBreakNext;
+
+  /// No description provided for @notificationRunningWorkNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: Work'**
+  String get notificationRunningWorkNext;
 }
 
 class _AppLocalizationsDelegate

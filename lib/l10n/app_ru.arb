@@ -37,5 +37,17 @@
 	"timerRunningWarning": "Поставьте таймер на паузу, чтобы изменить настройки.",
 	"resetToDefaults": "Сбросить к значениям по умолчанию",
 	"resetToDefaultsTitle": "Сбросить настройки таймера?",
-	"resetToDefaultsMessage": "Все длительности и количество сессий будут восстановлены по умолчанию."
+	"resetToDefaultsMessage": "Все длительности и количество сессий будут восстановлены по умолчанию.",
+	"notificationChannelOngoingName": "Активный таймер",
+	"notificationChannelOngoingDesc": "Показывает оставшееся время во время работы таймера Pomodoro.",
+	"notificationChannelAlertsName": "Оповещения таймера",
+	"notificationChannelAlertsDesc": "Уведомляет о завершении рабочей сессии или перерыва.",
+	"notificationDefaultAction": "Открыть таймер",
+	"notificationPaused": "Пауза",
+	"notificationWorkFinishedBody": "Время для короткого перерыва.",
+	"notificationWorkFinishedLongBreakBody": "Время для длинного перерыва.",
+	"notificationBreakFinishedBody": "Время вернуться к работе.",
+	"notificationRunningShortBreakNext": "Далее: Короткий перерыв",
+	"notificationRunningLongBreakNext": "Далее: Длинный перерыв",
+	"notificationRunningWorkNext": "Далее: Работа"
 }

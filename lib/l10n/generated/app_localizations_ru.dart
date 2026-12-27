@@ -124,4 +124,43 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get resetToDefaultsMessage =>
       'Все длительности и количество сессий будут восстановлены по умолчанию.';
+
+  @override
+  String get notificationChannelOngoingName => 'Активный таймер';
+
+  @override
+  String get notificationChannelOngoingDesc =>
+      'Показывает оставшееся время во время работы таймера Pomodoro.';
+
+  @override
+  String get notificationChannelAlertsName => 'Оповещения таймера';
+
+  @override
+  String get notificationChannelAlertsDesc =>
+      'Уведомляет о завершении рабочей сессии или перерыва.';
+
+  @override
+  String get notificationDefaultAction => 'Открыть таймер';
+
+  @override
+  String get notificationPaused => 'Пауза';
+
+  @override
+  String get notificationWorkFinishedBody => 'Время для короткого перерыва.';
+
+  @override
+  String get notificationWorkFinishedLongBreakBody =>
+      'Время для длинного перерыва.';
+
+  @override
+  String get notificationBreakFinishedBody => 'Время вернуться к работе.';
+
+  @override
+  String get notificationRunningShortBreakNext => 'Далее: Короткий перерыв';
+
+  @override
+  String get notificationRunningLongBreakNext => 'Далее: Длинный перерыв';
+
+  @override
+  String get notificationRunningWorkNext => 'Далее: Работа';
 }

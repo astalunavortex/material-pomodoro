@@ -9,6 +9,7 @@ import 'package:material_pomodoro/l10n/generated/app_localizations.dart';
 import 'core/app_settings.dart';
 import 'core/app_theme.dart';
 import 'core/desktop_check.dart';
+import 'core/notification_service.dart';
 import 'core/timer_settings.dart';
 import 'core/window_geometry.dart';
 import 'core/window_watcher.dart';
@@ -26,6 +27,16 @@ Future<void> main() async {
 
   await Future.wait([appSettings.initialize(), timerSettings.initialize()]);
 
+  final notifications = NotificationService();
+  await notifications.initialize(appSettings: appSettings);
+
+  final timerController = PomodoroTimerController(
+    settings: timerSettings,
+    appSettings: appSettings,
+    notifications: notifications,
+  );
+  await timerController.initialize();
+
   final geometry = isDesktop ? await WindowGeometry.load() : WindowGeometry();
 
   if (isDesktop) {
@@ -37,9 +48,8 @@ Future<void> main() async {
       providers: [
         ChangeNotifierProvider.value(value: appSettings),
         ChangeNotifierProvider.value(value: timerSettings),
-        ChangeNotifierProvider(
-          create: (_) => PomodoroTimerController(settings: timerSettings),
-        ),
+        ChangeNotifierProvider.value(value: timerController),
+        Provider<NotificationService>.value(value: notifications),
         Provider<WindowGeometry>.value(value: geometry),
       ],
       child: const MaterialPomodoroApp(),
@@ -136,6 +146,19 @@ class _HomeShellState extends State<HomeShell> {
     DurationScreen(),
     SettingsScreen(),
   ];
+
+  @override
+  void initState() {
+    super.initState();
+
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) {
+        return;
+      }
+
+      context.read<NotificationService>().requestPermissionOnFirstLaunch();
+    });
+  }
 
   @override
   Widget build(BuildContext context) {

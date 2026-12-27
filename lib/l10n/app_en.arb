@@ -37,5 +37,17 @@
 	"timerRunningWarning": "Pause the timer to change these settings.",
 	"resetToDefaults": "Reset to defaults",
 	"resetToDefaultsTitle": "Reset timer settings?",
-	"resetToDefaultsMessage": "All durations and the session count will be restored to their default values."
+	"resetToDefaultsMessage": "All durations and the session count will be restored to their default values.",
+	"notificationChannelOngoingName": "Active timer",
+	"notificationChannelOngoingDesc": "Shows the remaining time while the Pomodoro timer is running.",
+	"notificationChannelAlertsName": "Timer alerts",
+	"notificationChannelAlertsDesc": "Notifies when a focus session or break finishes.",
+	"notificationDefaultAction": "Open timer",
+	"notificationPaused": "Paused",
+	"notificationWorkFinishedBody": "Time for a short break.",
+	"notificationWorkFinishedLongBreakBody": "Time for a long break.",
+	"notificationBreakFinishedBody": "Time to get back to work.",
+	"notificationRunningShortBreakNext": "Next: Short break",
+	"notificationRunningLongBreakNext": "Next: Long break",
+	"notificationRunningWorkNext": "Next: Work"
 }
