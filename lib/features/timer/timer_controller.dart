@@ -69,13 +69,11 @@ class PomodoroTimerController extends ChangeNotifier
   }
 
   String get formattedRemaining {
-    String two(int value) {
-      return value.toString().padLeft(2, '0');
-    }
+    final totalSeconds = (remaining.inMilliseconds / 1000).ceil();
+    final minutes = totalSeconds ~/ 60;
+    final seconds = totalSeconds % 60;
 
-    final minutes = remaining.inMinutes;
-    final seconds = remaining.inSeconds % 60;
-
+    String two(int value) => value.toString().padLeft(2, '0');
     return '${two(minutes)}:${two(seconds)}';
   }
 
@@ -127,7 +125,6 @@ class PomodoroTimerController extends ChangeNotifier
 
         await _syncActiveNotifications(restoredEndAt);
       } else {
-        // Фаза успела завершиться, пока приложение было выгружено.
         _completePhase(checkPendingOrShow: false);
       }
     } else if (savedStatus == TimerStatus.paused && remainingMs is int) {
