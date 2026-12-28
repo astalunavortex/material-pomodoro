@@ -8,6 +8,10 @@ import '../../core/app_settings.dart';
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
+  Widget _fitLabel(Widget child) {
+    return FittedBox(fit: BoxFit.scaleDown, child: child);
+  }
+
   @override
   Widget build(BuildContext context) {
     final settings = context.watch<AppSettings>();
@@ -38,17 +42,17 @@ class SettingsScreen extends StatelessWidget {
                       segments: [
                         ButtonSegment(
                           value: ThemePreference.system,
-                          label: Text(l10n.themeSystem),
+                          label: _fitLabel(Text(l10n.themeSystem, maxLines: 1)),
                           icon: const Icon(Icons.brightness_auto),
                         ),
                         ButtonSegment(
                           value: ThemePreference.light,
-                          label: Text(l10n.themeLight),
+                          label: _fitLabel(Text(l10n.themeLight, maxLines: 1)),
                           icon: const Icon(Icons.light_mode),
                         ),
                         ButtonSegment(
                           value: ThemePreference.dark,
-                          label: Text(l10n.themeDark),
+                          label: _fitLabel(Text(l10n.themeDark, maxLines: 1)),
                           icon: const Icon(Icons.dark_mode),
                         ),
                       ],
@@ -70,56 +74,62 @@ class SettingsScreen extends StatelessWidget {
                       segments: [
                         ButtonSegment(
                           value: AccentChoice.blue,
-                          label: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Container(
-                                width: 12,
-                                height: 12,
-                                decoration: BoxDecoration(
-                                  color: AccentChoice.blue.color,
-                                  shape: BoxShape.circle,
+                          label: _fitLabel(
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Container(
+                                  width: 12,
+                                  height: 12,
+                                  decoration: BoxDecoration(
+                                    color: AccentChoice.blue.color,
+                                    shape: BoxShape.circle,
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(width: 6),
-                              Text(l10n.accentBlue),
-                            ],
+                                const SizedBox(width: 6),
+                                Text(l10n.accentBlue),
+                              ],
+                            ),
                           ),
                         ),
                         ButtonSegment(
                           value: AccentChoice.green,
-                          label: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Container(
-                                width: 12,
-                                height: 12,
-                                decoration: BoxDecoration(
-                                  color: AccentChoice.green.color,
-                                  shape: BoxShape.circle,
+                          label: _fitLabel(
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Container(
+                                  width: 12,
+                                  height: 12,
+                                  decoration: BoxDecoration(
+                                    color: AccentChoice.green.color,
+                                    shape: BoxShape.circle,
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(width: 6),
-                              Text(l10n.accentGreen),
-                            ],
-                          ),
+                                const SizedBox(width: 6),
+                                Text(l10n.accentGreen),
+                              ],
+                            ),
+                        ),
                         ),
                         ButtonSegment(
                           value: AccentChoice.red,
-                          label: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Container(
-                                width: 12,
-                                height: 12,
-                                decoration: BoxDecoration(
-                                  color: AccentChoice.red.color,
-                                  shape: BoxShape.circle,
+                          label: _fitLabel(
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Container(
+                                  width: 12,
+                                  height: 12,
+                                  decoration: BoxDecoration(
+                                    color: AccentChoice.red.color,
+                                    shape: BoxShape.circle,
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(width: 6),
-                              Text(l10n.accentRed),
-                            ],
+                                const SizedBox(width: 6),
+                                Text(l10n.accentRed),
+                              ],
+                            ),
                           ),
                         ),
                       ],
@@ -143,17 +153,17 @@ class SettingsScreen extends StatelessWidget {
                       segments: [
                         ButtonSegment(
                           value: LanguagePreference.system,
-                          label: Text(l10n.languageSystem),
+                          label: _fitLabel(Text(l10n.languageSystem, maxLines: 1)),
                           icon: const Icon(Icons.settings_suggest),
                         ),
                         ButtonSegment(
                           value: LanguagePreference.english,
-                          label: Text(l10n.languageEnglish),
+                          label: _fitLabel(Text(l10n.languageEnglish, maxLines: 1)),
                           icon: const Icon(Icons.language),
                         ),
                         ButtonSegment(
                           value: LanguagePreference.russian,
-                          label: Text(l10n.languageRussian),
+                          label: _fitLabel(Text(l10n.languageRussian, maxLines: 1)),
                           icon: const Icon(Icons.translate),
                         ),
                       ],
