@@ -313,18 +313,18 @@ class _CircleIconButton extends StatelessWidget {
     final colorScheme = theme.colorScheme;
 
     return SizedBox(
-      width: 56,
-      height: 56,
+      width: 64,
+      height: 64,
       child: IconButton(
         onPressed: onPressed,
         style: IconButton.styleFrom(
           backgroundColor: colorScheme.surfaceContainerHighest,
           foregroundColor: colorScheme.primary,
-          minimumSize: const Size(56, 56),
+          minimumSize: const Size(64, 64),
           padding: EdgeInsets.zero,
           shape: const CircleBorder(),
         ),
-        icon: Icon(icon, size: 28),
+        icon: Icon(icon, size: 32),
       ),
     );
   }
