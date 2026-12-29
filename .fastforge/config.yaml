@@ -1,0 +1,8 @@
+project:
+  display_name: Material Pomodoro
+  description: Material 3 Pomodoro timer for Linux and Android
+  homepage: https://github.com/astalunavortex/material-pomodoro
+  app_id: com.astalunavortex.materialpomodoro
+  package_name: material-pomodoro
+  icon: assets/app_icon.svg
+  license: MIT
