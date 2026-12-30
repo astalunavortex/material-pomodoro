@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Material Pomodoro
+Icon=com.astalunavortex.materialpomodoro
+Exec=MaterialPomodoro %U
+Categories=Utility;

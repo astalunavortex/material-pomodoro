@@ -6,3 +6,4 @@ project:
   package_name: material-pomodoro
   icon: assets/app_icon.svg
   license: MIT
+  maintainer: astalunavortex
